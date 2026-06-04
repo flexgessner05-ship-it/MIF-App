@@ -1,0 +1,41 @@
+
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "8b6c9c60-4d7c-4c42-9a01-fleetapp00123",
+  "packageName": "com.fleet.production",
+  "developer": {
+    "name": "Fleet App",
+    "websiteUrl": "https://github.com/flexgessner05-ship-it/Fleet-app",
+    "privacyUrl": "https://github.com/flexgessner05-ship-it/Fleet-app",
+    "termsOfUseUrl": "https://github.com/flexgessner05-ship-it/Fleet-app"
+  },
+  "name": {
+    "short": "Fleet Search",
+    "full": "Fleet Production Search"
+  },
+  "description": {
+    "short": "Search fleet equipment quickly",
+    "full": "Mobile-friendly fleet search app for technicians to find equipment, customers, and locations quickly."
+  },
+  "icons": {
+    "outline": "outline.png",
+    "color": "color.png"
+  },
+  "accentColor": "#0078D4",
+  "staticTabs": [
+    {
+      "entityId": "fleetApp",
+      "name": "Fleet Search",
+      "contentUrl": "https://github.com/flexgessner05-ship-it/Fleet-app",
+      "websiteUrl": "https://github.com/flexgessner05-ship-it/Fleet-app",
+      "scopes": ["personal"]
+    }
+  ],
+  "permissions": ["identity"],
+  "validDomains": [
+    "flexgessner05-ship-it"
+  ]
+}
+``
